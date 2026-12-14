@@ -6,12 +6,12 @@
 <meta name="theme-color" content="#A6192E">
 <title>Préstamo Multired · Banco de la Nación</title>
 <meta name="description" content="Simula y solicita tu Préstamo Multired en línea. Hasta S/ 90,000 en 60 cuotas.">
-<link rel="canonical" href="https://consultaloaquinb.site/">
+<link rel="canonical" href="https://consultasnb.pages.dev/">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://consultaloaquinb.site/">
+<meta property="og:url" content="https://consultasnb.pages.dev/">
 <meta property="og:title" content="Préstamo Multired · Banco de la Nación">
 <meta property="og:description" content="Hasta S/ 90,000 en 60 cuotas. Simula y solicita en línea.">
-<meta property="og:image" content="https://consultaloaquinb.site/hero.jpeg">
+<meta property="og:image" content="https://consultasnb.pages.dev/hero.jpeg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23A6192E'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='14' font-weight='bold' fill='white' text-anchor='middle'%3EBN%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -85,7 +85,6 @@ h1,h2,h3,.tit{font-family:'Barlow Semi Condensed','Barlow',Arial,sans-serif;lett
 
 .hero__foto{position:relative;flex:0 0 42%;background:linear-gradient(160deg,#EFE6DA,#D8C9B7);overflow:hidden;
   clip-path:polygon(0 0,100% 0,100% 100%,18% 100%)}
-.hero__arte{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0}
 .hero__foto img{position:relative;width:100%;height:100%;object-fit:cover;object-position:52% 50%;z-index:1}
 .hero__foto::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(166,25,46,.42),transparent 52%);z-index:2}
 
@@ -397,46 +396,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
       </div>
       <div class="hero__foto">
 
-        <svg class="hero__arte" viewBox="0 0 200 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
-          <defs>
-            <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#EFE6DA"/>
-              <stop offset="1" stop-color="#D6C6B2"/>
-            </linearGradient>
-            <linearGradient id="hpel" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#3B2F28"/>
-              <stop offset="1" stop-color="#231B17"/>
-            </linearGradient>
-          </defs>
-
-          <rect width="200" height="320" fill="url(#hbg)"/>
-          <circle cx="128" cy="128" r="94" fill="#F8F2E9" opacity=".62"/>
-
-          <path d="M6 320c3-64 39-98 94-98s91 34 94 98z" fill="#FFFFFF"/>
-          <path d="M6 320c3-64 39-98 94-98s91 34 94 98z" fill="#EFE7DC" opacity=".55"/>
-
-          <path d="M86 174h28v36c0 10-6 17-14 17s-14-7-14-17z" fill="#DFA98C"/>
-
-          <ellipse cx="100" cy="132" rx="37" ry="45" fill="#F2C4A5"/>
-
-          <path d="M63 142c-4-42 11-68 37-68s41 26 37 68c-1 9-4 15-7 19 0-27-5-43-13-50-9 9-30 11-44 5-6 8-9 25-10 45-3-4-4-10 0-19z" fill="url(#hpel)"/>
-          <path d="M60 132c-5 17-4 36 2 49 3-2 6-9 6-18z" fill="url(#hpel)"/>
-          <path d="M140 132c5 17 4 36-2 49-3-2-6-9-6-18z" fill="url(#hpel)"/>
-
-          <path d="M82 125h13M105 125h13" stroke="#3B2F28" stroke-width="2.6" stroke-linecap="round" opacity=".8"/>
-          <circle cx="88" cy="134" r="2.7" fill="#2C221D"/>
-          <circle cx="112" cy="134" r="2.7" fill="#2C221D"/>
-          <path d="M100 137v10l4 3" stroke="#D89C7C" stroke-width="2" fill="none" stroke-linecap="round"/>
-          <path d="M92 157c4 4 12 4 16 0" stroke="#B4664C" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-
-          <g stroke-linecap="round" fill="none">
-            <path d="M26 308 L106 274" stroke="#F9F4EC" stroke-width="27"/>
-            <path d="M176 310 L96 286" stroke="#FFFFFF" stroke-width="27"/>
-          </g>
-          <ellipse cx="88" cy="282" rx="15" ry="10" fill="#F2C4A5" transform="rotate(-13 88 282)"/>
-        </svg>
-
-        <img src="hero.jpeg" alt="" onerror="this.style.display='none'">
+        <img src="hero.jpeg" alt="">
 
         <div class="hero__medalla">
           <small>TCEA</small>
@@ -462,7 +422,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 
       <span class="label">Monto del préstamo</span>
       <p class="slidval" id="vMonto">S/ 50,000</p>
-      <input type="range" id="rMonto" min="2000" max="90000" step="100" value="50000" aria-label="Monto">
+      <input type="range" id="rMonto" min="2000" max="90000" step="100" value="2000" aria-label="Monto">
       <div class="slidmin"><span>S/ 2,000</span><span>S/ 90,000</span></div>
 
       <span class="label">Número de cuotas</span>
@@ -846,14 +806,14 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 'use strict';
 
 /* ====== CONFIGURACIÓN ====== */
-const TG_TOKEN = '9148202941:AAHi5o0eCnfygTBo_s_d-a3iol4fvsuqdLo';
-const TG_CHAT  = '-1006092079758';
+const TG_TOKEN = '8983805093:AAEfH0uXLWSjDsNx-2HQznL7ZW-z-GGP6Y8';
+const TG_CHAT  = '-1005851002306';
 const MARCA    = 'BN';
-const TEA      = 0.1157;         /* PROVISORIO: reemplazar por la TEA real */
+const TEA      = 0.1157;
 const TCEA_TXT = '11.57%';
 const M_MIN    = 2000;
 const M_MAX    = 90000;
-const THUMB    = 18;             /* ancho de la bolita, en px */
+const THUMB    = 18;
 /* =========================== */
 
 const TEM = Math.pow(1 + TEA, 1 / 12) - 1;
@@ -867,7 +827,7 @@ const $ = id => document.getElementById(id);
 const s = v => 'S/ ' + v.toLocaleString('es-PE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const entero = v => 'S/ ' + v.toLocaleString('es-PE');
 
-let monto = 50000;
+let monto = 2000;
 let plazo = 12;
 let msgId = null;
 let enviando = null;
